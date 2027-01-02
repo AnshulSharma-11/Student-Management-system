@@ -55,3 +55,4 @@ Update for December 29, 2026
 Update for December 30, 2026
 
 full power beginning
+votig rights in yes
